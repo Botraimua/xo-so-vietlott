@@ -16457,3 +16457,75 @@
 {"ngay": "2026-12-02", "ma": "power_535", "chien_luoc": "Mẫu hình", "so": [12, 17, 19, 20, 21], "so_db": 5, "sau_ky": "01041"}
 {"ngay": "2026-12-02", "ma": "power_535", "chien_luoc": "Mẫu hình", "so": [6, 9, 13, 17, 35], "so_db": 7, "sau_ky": "01041"}
 {"ngay": "2026-12-02", "ma": "power_535", "chien_luoc": "Mẫu hình", "so": [7, 13, 17, 26, 28], "so_db": 8, "sau_ky": "01041"}
+{"ngay": "2026-12-02", "ma": "power_645", "chien_luoc": "Ngẫu nhiên", "so": [9, 10, 12, 23, 32, 34], "so_db": null, "sau_ky": "01596"}
+{"ngay": "2026-12-02", "ma": "power_645", "chien_luoc": "Ngẫu nhiên", "so": [5, 11, 14, 33, 37, 41], "so_db": null, "sau_ky": "01596"}
+{"ngay": "2026-12-02", "ma": "power_645", "chien_luoc": "Ngẫu nhiên", "so": [2, 7, 9, 23, 33, 38], "so_db": null, "sau_ky": "01596"}
+{"ngay": "2026-12-02", "ma": "power_645", "chien_luoc": "Ngẫu nhiên", "so": [3, 10, 14, 27, 28, 41], "so_db": null, "sau_ky": "01596"}
+{"ngay": "2026-12-02", "ma": "power_645", "chien_luoc": "Số nóng", "so": [9, 20, 22, 30, 42, 44], "so_db": null, "sau_ky": "01596"}
+{"ngay": "2026-12-02", "ma": "power_645", "chien_luoc": "Số nóng", "so": [10, 13, 21, 23, 26, 39], "so_db": null, "sau_ky": "01596"}
+{"ngay": "2026-12-02", "ma": "power_645", "chien_luoc": "Số nóng", "so": [6, 14, 18, 38, 44, 45], "so_db": null, "sau_ky": "01596"}
+{"ngay": "2026-12-02", "ma": "power_645", "chien_luoc": "Số nóng", "so": [15, 20, 23, 34, 35, 45], "so_db": null, "sau_ky": "01596"}
+{"ngay": "2026-12-02", "ma": "power_645", "chien_luoc": "Số lạnh", "so": [18, 25, 26, 32, 34, 37], "so_db": null, "sau_ky": "01596"}
+{"ngay": "2026-12-02", "ma": "power_645", "chien_luoc": "Số lạnh", "so": [5, 7, 17, 24, 34, 39], "so_db": null, "sau_ky": "01596"}
+{"ngay": "2026-12-02", "ma": "power_645", "chien_luoc": "Số lạnh", "so": [10, 11, 12, 25, 29, 41], "so_db": null, "sau_ky": "01596"}
+{"ngay": "2026-12-02", "ma": "power_645", "chien_luoc": "Số lạnh", "so": [1, 10, 21, 26, 27, 30], "so_db": null, "sau_ky": "01596"}
+{"ngay": "2026-12-02", "ma": "power_645", "chien_luoc": "Lâu chưa về", "so": [3, 8, 9, 21, 41, 42], "so_db": null, "sau_ky": "01596"}
+{"ngay": "2026-12-02", "ma": "power_645", "chien_luoc": "Lâu chưa về", "so": [3, 8, 11, 34, 37, 42], "so_db": null, "sau_ky": "01596"}
+{"ngay": "2026-12-02", "ma": "power_645", "chien_luoc": "Lâu chưa về", "so": [3, 8, 11, 17, 21, 41], "so_db": null, "sau_ky": "01596"}
+{"ngay": "2026-12-02", "ma": "power_645", "chien_luoc": "Lâu chưa về", "so": [3, 11, 17, 34, 41, 42], "so_db": null, "sau_ky": "01596"}
+{"ngay": "2026-12-02", "ma": "power_645", "chien_luoc": "Không lặp lại", "so": [21, 25, 34, 37, 43, 44], "so_db": null, "sau_ky": "01596"}
+{"ngay": "2026-12-02", "ma": "power_645", "chien_luoc": "Không lặp lại", "so": [8, 12, 27, 36, 38, 42], "so_db": null, "sau_ky": "01596"}
+{"ngay": "2026-12-02", "ma": "power_645", "chien_luoc": "Không lặp lại", "so": [5, 6, 20, 28, 38, 45], "so_db": null, "sau_ky": "01596"}
+{"ngay": "2026-12-02", "ma": "power_645", "chien_luoc": "Không lặp lại", "so": [7, 13, 19, 24, 42, 45], "so_db": null, "sau_ky": "01596"}
+{"ngay": "2026-12-02", "ma": "power_645", "chien_luoc": "Suy giảm mũ", "so": [1, 6, 14, 28, 30, 40], "so_db": null, "sau_ky": "01596"}
+{"ngay": "2026-12-02", "ma": "power_645", "chien_luoc": "Suy giảm mũ", "so": [2, 13, 29, 31, 32, 35], "so_db": null, "sau_ky": "01596"}
+{"ngay": "2026-12-02", "ma": "power_645", "chien_luoc": "Suy giảm mũ", "so": [3, 4, 5, 7, 17, 22], "so_db": null, "sau_ky": "01596"}
+{"ngay": "2026-12-02", "ma": "power_645", "chien_luoc": "Suy giảm mũ", "so": [1, 13, 14, 16, 18, 30], "so_db": null, "sau_ky": "01596"}
+{"ngay": "2026-12-02", "ma": "power_645", "chien_luoc": "Tần suất cặp", "so": [5, 15, 16, 22, 27, 41], "so_db": null, "sau_ky": "01596"}
+{"ngay": "2026-12-02", "ma": "power_645", "chien_luoc": "Tần suất cặp", "so": [6, 9, 10, 16, 17, 41], "so_db": null, "sau_ky": "01596"}
+{"ngay": "2026-12-02", "ma": "power_645", "chien_luoc": "Tần suất cặp", "so": [6, 17, 18, 19, 22, 40], "so_db": null, "sau_ky": "01596"}
+{"ngay": "2026-12-02", "ma": "power_645", "chien_luoc": "Tần suất cặp", "so": [6, 27, 29, 30, 31, 45], "so_db": null, "sau_ky": "01596"}
+{"ngay": "2026-12-02", "ma": "power_645", "chien_luoc": "Chuỗi Markov", "so": [6, 22, 30, 37, 42, 45], "so_db": null, "sau_ky": "01596"}
+{"ngay": "2026-12-02", "ma": "power_645", "chien_luoc": "Chuỗi Markov", "so": [2, 9, 14, 20, 36, 45], "so_db": null, "sau_ky": "01596"}
+{"ngay": "2026-12-02", "ma": "power_645", "chien_luoc": "Chuỗi Markov", "so": [8, 9, 14, 18, 24, 38], "so_db": null, "sau_ky": "01596"}
+{"ngay": "2026-12-02", "ma": "power_645", "chien_luoc": "Chuỗi Markov", "so": [2, 7, 15, 26, 28, 44], "so_db": null, "sau_ky": "01596"}
+{"ngay": "2026-12-02", "ma": "power_645", "chien_luoc": "Mẫu hình", "so": [12, 19, 26, 30, 36, 40], "so_db": null, "sau_ky": "01596"}
+{"ngay": "2026-12-02", "ma": "power_645", "chien_luoc": "Mẫu hình", "so": [18, 26, 32, 33, 38, 41], "so_db": null, "sau_ky": "01596"}
+{"ngay": "2026-12-02", "ma": "power_645", "chien_luoc": "Mẫu hình", "so": [7, 17, 27, 30, 33, 44], "so_db": null, "sau_ky": "01596"}
+{"ngay": "2026-12-02", "ma": "power_645", "chien_luoc": "Mẫu hình", "so": [11, 25, 31, 36, 38, 43], "so_db": null, "sau_ky": "01596"}
+{"ngay": "2026-12-02", "ma": "power_535", "chien_luoc": "Ngẫu nhiên", "so": [3, 5, 16, 29, 35], "so_db": 9, "sau_ky": "01043"}
+{"ngay": "2026-12-02", "ma": "power_535", "chien_luoc": "Ngẫu nhiên", "so": [2, 7, 14, 17, 31], "so_db": 6, "sau_ky": "01043"}
+{"ngay": "2026-12-02", "ma": "power_535", "chien_luoc": "Ngẫu nhiên", "so": [9, 12, 26, 27, 28], "so_db": 8, "sau_ky": "01043"}
+{"ngay": "2026-12-02", "ma": "power_535", "chien_luoc": "Ngẫu nhiên", "so": [12, 14, 15, 17, 33], "so_db": 2, "sau_ky": "01043"}
+{"ngay": "2026-12-02", "ma": "power_535", "chien_luoc": "Số nóng", "so": [6, 14, 19, 24, 32], "so_db": 7, "sau_ky": "01043"}
+{"ngay": "2026-12-02", "ma": "power_535", "chien_luoc": "Số nóng", "so": [6, 9, 14, 21, 28], "so_db": 6, "sau_ky": "01043"}
+{"ngay": "2026-12-02", "ma": "power_535", "chien_luoc": "Số nóng", "so": [6, 8, 22, 27, 33], "so_db": 6, "sau_ky": "01043"}
+{"ngay": "2026-12-02", "ma": "power_535", "chien_luoc": "Số nóng", "so": [3, 7, 11, 23, 35], "so_db": 6, "sau_ky": "01043"}
+{"ngay": "2026-12-02", "ma": "power_535", "chien_luoc": "Số lạnh", "so": [1, 6, 16, 23, 25], "so_db": 9, "sau_ky": "01043"}
+{"ngay": "2026-12-02", "ma": "power_535", "chien_luoc": "Số lạnh", "so": [1, 5, 6, 14, 27], "so_db": 5, "sau_ky": "01043"}
+{"ngay": "2026-12-02", "ma": "power_535", "chien_luoc": "Số lạnh", "so": [10, 11, 16, 21, 25], "so_db": 6, "sau_ky": "01043"}
+{"ngay": "2026-12-02", "ma": "power_535", "chien_luoc": "Số lạnh", "so": [9, 19, 24, 29, 30], "so_db": 5, "sau_ky": "01043"}
+{"ngay": "2026-12-02", "ma": "power_535", "chien_luoc": "Lâu chưa về", "so": [10, 17, 27, 31, 35], "so_db": 7, "sau_ky": "01043"}
+{"ngay": "2026-12-02", "ma": "power_535", "chien_luoc": "Lâu chưa về", "so": [14, 17, 22, 27, 31], "so_db": 12, "sau_ky": "01043"}
+{"ngay": "2026-12-02", "ma": "power_535", "chien_luoc": "Lâu chưa về", "so": [14, 19, 27, 31, 35], "so_db": 11, "sau_ky": "01043"}
+{"ngay": "2026-12-02", "ma": "power_535", "chien_luoc": "Lâu chưa về", "so": [6, 19, 27, 29, 31], "so_db": 12, "sau_ky": "01043"}
+{"ngay": "2026-12-02", "ma": "power_535", "chien_luoc": "Không lặp lại", "so": [5, 8, 9, 12, 31], "so_db": 7, "sau_ky": "01043"}
+{"ngay": "2026-12-02", "ma": "power_535", "chien_luoc": "Không lặp lại", "so": [1, 2, 18, 27, 35], "so_db": 11, "sau_ky": "01043"}
+{"ngay": "2026-12-02", "ma": "power_535", "chien_luoc": "Không lặp lại", "so": [5, 18, 22, 32, 35], "so_db": 9, "sau_ky": "01043"}
+{"ngay": "2026-12-02", "ma": "power_535", "chien_luoc": "Không lặp lại", "so": [5, 8, 12, 19, 27], "so_db": 9, "sau_ky": "01043"}
+{"ngay": "2026-12-02", "ma": "power_535", "chien_luoc": "Suy giảm mũ", "so": [5, 20, 25, 33, 34], "so_db": 6, "sau_ky": "01043"}
+{"ngay": "2026-12-02", "ma": "power_535", "chien_luoc": "Suy giảm mũ", "so": [6, 8, 13, 22, 24], "so_db": 2, "sau_ky": "01043"}
+{"ngay": "2026-12-02", "ma": "power_535", "chien_luoc": "Suy giảm mũ", "so": [12, 22, 26, 29, 33], "so_db": 1, "sau_ky": "01043"}
+{"ngay": "2026-12-02", "ma": "power_535", "chien_luoc": "Suy giảm mũ", "so": [4, 8, 10, 20, 26], "so_db": 12, "sau_ky": "01043"}
+{"ngay": "2026-12-02", "ma": "power_535", "chien_luoc": "Tần suất cặp", "so": [2, 8, 16, 22, 30], "so_db": 5, "sau_ky": "01043"}
+{"ngay": "2026-12-02", "ma": "power_535", "chien_luoc": "Tần suất cặp", "so": [7, 9, 10, 16, 20], "so_db": 4, "sau_ky": "01043"}
+{"ngay": "2026-12-02", "ma": "power_535", "chien_luoc": "Tần suất cặp", "so": [5, 6, 7, 8, 29], "so_db": 11, "sau_ky": "01043"}
+{"ngay": "2026-12-02", "ma": "power_535", "chien_luoc": "Tần suất cặp", "so": [6, 13, 25, 33, 35], "so_db": 2, "sau_ky": "01043"}
+{"ngay": "2026-12-02", "ma": "power_535", "chien_luoc": "Chuỗi Markov", "so": [2, 8, 17, 18, 25], "so_db": 9, "sau_ky": "01043"}
+{"ngay": "2026-12-02", "ma": "power_535", "chien_luoc": "Chuỗi Markov", "so": [2, 5, 8, 13, 28], "so_db": 5, "sau_ky": "01043"}
+{"ngay": "2026-12-02", "ma": "power_535", "chien_luoc": "Chuỗi Markov", "so": [13, 17, 20, 23, 35], "so_db": 12, "sau_ky": "01043"}
+{"ngay": "2026-12-02", "ma": "power_535", "chien_luoc": "Chuỗi Markov", "so": [11, 13, 14, 17, 22], "so_db": 12, "sau_ky": "01043"}
+{"ngay": "2026-12-02", "ma": "power_535", "chien_luoc": "Mẫu hình", "so": [3, 5, 17, 18, 32], "so_db": 1, "sau_ky": "01043"}
+{"ngay": "2026-12-02", "ma": "power_535", "chien_luoc": "Mẫu hình", "so": [12, 17, 19, 20, 21], "so_db": 5, "sau_ky": "01043"}
+{"ngay": "2026-12-02", "ma": "power_535", "chien_luoc": "Mẫu hình", "so": [6, 9, 13, 17, 35], "so_db": 7, "sau_ky": "01043"}
+{"ngay": "2026-12-02", "ma": "power_535", "chien_luoc": "Mẫu hình", "so": [8, 13, 17, 26, 28], "so_db": 8, "sau_ky": "01043"}

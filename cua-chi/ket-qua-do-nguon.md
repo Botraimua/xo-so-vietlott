@@ -1,11 +1,11 @@
 # Kết quả dò nguồn
 
-Đo lúc **16:26 ngày 02/12/2026** (giờ Việt Nam).
+Đo lúc **19:42 ngày 02/12/2026** (giờ Việt Nam).
 
 ```
 ## 1. Máy đang chạy đứng ở đâu
 
-  Địa chỉ IP: 135.232.201.69
+  Địa chỉ IP: 134.138.45.143
   Quốc gia  : US   nhà mạng: AS8075 Microsoft Corporation
 
 ## 2. Chính vietlott.vn — đường mà bộ crawler gốc dùng
@@ -18,17 +18,17 @@
 
 ## 3. Các trang kết quả xổ số khác
 
-  ✗ kqxs.vn               HTTP 404          311229 byte  4.3s
-  ✓ minhngoc              HTTP 200          199272 byte  2.0s   ngày mới nhất 02/12/2026  (CÓ hôm nay)
-  ✗ xosodaiphat           HTTP 404           38523 byte  0.5s
-  ✗ xoso.me               HTTP 404           43196 byte  1.0s
+  ✗ kqxs.vn               HTTP 404          311229 byte  3.7s
+  ✓ minhngoc              HTTP 200          199266 byte  1.9s   ngày mới nhất 02/12/2026  (CÓ hôm nay)
+  ✗ xosodaiphat           HTTP 404           38523 byte  0.4s
+  ✗ xoso.me               HTTP 404           43196 byte  0.9s
   ✓ ketqua1               HTTP 200            6990 byte  0.6s   không thấy ngày nào
 
 ## 4. Kho dữ liệu sẵn trên GitHub (đường dự phòng)
 
   ✓ vietvudanh/power655   HTTP 200          157149 byte  0.1s   kỳ cuối 01431 ngày 2026-12-01  (1431 kỳ)
-  ✓ vietvudanh/power645   HTTP 200          149237 byte  0.1s   kỳ cuối 01595 ngày 2026-11-29  (1398 kỳ)
-  ✓ vietvudanh/power535   HTTP 200          109958 byte  0.1s   kỳ cuối 01042 ngày 2026-12-01  (1042 kỳ)
+  ✓ vietvudanh/power645   HTTP 200          149338 byte  0.1s   kỳ cuối 01596 ngày 2026-12-02  (1399 kỳ)
+  ✓ vietvudanh/power535   HTTP 200          110059 byte  0.1s   kỳ cuối 01043 ngày 2026-12-02  (1043 kỳ)
   ✓ googlesky/power655    HTTP 200          175680 byte  0.1s   kỳ cuối 01430 ngày 2026-11-28  (1430 kỳ)
   ✓ googlesky/power645    HTTP 200          166103 byte  0.1s   kỳ cuối 01595 ngày 2026-11-29  (1398 kỳ)
   ✗ googlesky/power535    HTTP 404              14 byte  0.1s
