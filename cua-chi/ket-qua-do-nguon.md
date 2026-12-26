@@ -1,36 +1,36 @@
 # Kết quả dò nguồn
 
-Đo lúc **03:11 ngày 26/12/2026** (giờ Việt Nam).
+Đo lúc **20:44 ngày 26/12/2026** (giờ Việt Nam).
 
 ```
 ## 1. Máy đang chạy đứng ở đâu
 
-  Địa chỉ IP: 20.83.38.215
+  Địa chỉ IP: 48.217.188.214
   Quốc gia  : US   nhà mạng: AS8075 Microsoft Corporation
 
 ## 2. Chính vietlott.vn — đường mà bộ crawler gốc dùng
 
-  ✗ trang chủ             HTTP 403            5235 byte  0.2s
-  ✗ thử lấy cookie        HTTP 403            5262 byte  0.0s   không có cookie (không sao, crawler không cần)
-  ✗ power_655             HTTP 403            6308 byte  0.1s
-  ✗ power_645             HTTP 403            6306 byte  0.0s
-  ✗ power_535             HTTP 403            6307 byte  0.0s
+  ✗ trang chủ             HTTP 403            5238 byte  0.3s
+  ✗ thử lấy cookie        HTTP 403            5267 byte  0.1s   không có cookie (không sao, crawler không cần)
+  ✗ power_655             HTTP 403            6320 byte  0.0s
+  ✗ power_645             HTTP 403            6314 byte  0.0s
+  ✗ power_535             HTTP 403            6314 byte  0.0s
 
 ## 3. Các trang kết quả xổ số khác
 
-  ✗ kqxs.vn               HTTP 404          321489 byte  3.4s
-  ✓ minhngoc              HTTP 200          199197 byte  3.5s   ngày mới nhất 26/12/2026  (CÓ hôm nay)
-  ✗ xosodaiphat           HTTP 404           39285 byte  1.4s
-  ✗ xoso.me               HTTP 404           42776 byte  1.0s
-  ✓ ketqua1               HTTP 200            6990 byte  0.7s   không thấy ngày nào
+  ✗ kqxs.vn               HTTP 404          321489 byte  2.5s
+  ✓ minhngoc              HTTP 200          199300 byte  1.9s   ngày mới nhất 26/12/2026  (CÓ hôm nay)
+  ✗ xosodaiphat           HTTP 404           39285 byte  0.8s
+  ✗ xoso.me               HTTP 404           42687 byte  0.4s
+  ✓ ketqua1               HTTP 200            6990 byte  0.5s   không thấy ngày nào
 
 ## 4. Kho dữ liệu sẵn trên GitHub (đường dự phòng)
 
-  ✓ vietvudanh/power655   HTTP 200          158186 byte  0.3s   kỳ cuối 01441 ngày 2026-12-24  (1441 kỳ)
-  ✓ vietvudanh/power645   HTTP 200          150355 byte  0.2s   kỳ cuối 01606 ngày 2026-12-25  (1409 kỳ)
-  ✓ vietvudanh/power535   HTTP 200          114772 byte  0.2s   kỳ cuối 01090 ngày 2026-12-25  (1090 kỳ)
-  ✓ googlesky/power655    HTTP 200          177026 byte  0.2s   kỳ cuối 01441 ngày 2026-12-24  (1441 kỳ)
-  ✓ googlesky/power645    HTTP 200          167295 byte  0.1s   kỳ cuối 01605 ngày 2026-12-23  (1408 kỳ)
+  ✓ vietvudanh/power655   HTTP 200          158290 byte  0.0s   kỳ cuối 01442 ngày 2026-12-26  (1442 kỳ)
+  ✓ vietvudanh/power645   HTTP 200          150355 byte  0.0s   kỳ cuối 01606 ngày 2026-12-25  (1409 kỳ)
+  ✓ vietvudanh/power535   HTTP 200          114873 byte  0.0s   kỳ cuối 01091 ngày 2026-12-26  (1091 kỳ)
+  ✓ googlesky/power655    HTTP 200          177026 byte  0.1s   kỳ cuối 01441 ngày 2026-12-24  (1441 kỳ)
+  ✓ googlesky/power645    HTTP 200          167414 byte  0.1s   kỳ cuối 01606 ngày 2026-12-25  (1409 kỳ)
   ✗ googlesky/power535    HTTP 404              14 byte  0.1s
 
 ```
